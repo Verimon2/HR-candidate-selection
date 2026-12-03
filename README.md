@@ -137,3 +137,5 @@ export DATABASE_URL="postgresql://postgres:postgres@localhost:5432/hr_agent_db?s
 * **Web Portal / FastAPI Endpoint:** Wrap the LangGraph execution and `Command(resume=...)` triggers in a REST API with a frontend HR dashboard to inspect active `thread_id` checkpoints.
 * **RAG Knowledge Base Integration:** Connect the Onboarding Coordinator Agent to a vector database (e.g., ChromaDB) containing internal company policies, compliance guidelines (such as Saudi PDPL), and role-specific onboarding handbooks.
 
+this project done under sdaia academy 
+https://github.com/SDAIAAcademy
